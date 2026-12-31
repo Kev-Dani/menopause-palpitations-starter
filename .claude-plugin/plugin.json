@@ -1,0 +1,18 @@
+{
+  "name": "menopause-palpitations-starter",
+  "displayName": "Menopause Heart Palpitations & Dizziness Guide - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, warm, evidence-based introduction to heart palpitations and dizziness in perimenopause and after menopause. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/menopause-palpitations-starter",
+  "supportUrl": "https://github.com/Kev-Dani/menopause-palpitations-starter/issues",
+  "keywords": [
+    "menopause",
+    "perimenopause",
+    "palpitations",
+    "dizziness",
+    "women's health"
+  ]
+}
